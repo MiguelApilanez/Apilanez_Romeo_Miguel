@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\doormovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\doormovement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|c:\\users\\usuario\\onedrive\\documentos\\proyectos\\programacion\\poo\\assets\\poo\\scriptsclase\\uispecialcoins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\uispecialcoins.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\specialcoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\specialcoin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\specialcoinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\specialcoinmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{18EC0D10-6226-E3FD-FCF3-C1DF2AF4D2A2}|fps.AI.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\fps\\scripts\\ai\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{18EC0D10-6226-E3FD-FCF3-C1DF2AF4D2A2}|fps.AI.csproj|solutionrelative:assets\\fps\\scripts\\ai\\enemycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3C09F037-1E01-CC2A-C8B4-48CA80A4D934}|fps.Game.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\fps\\scripts\\game\\shared\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3C09F037-1E01-CC2A-C8B4-48CA80A4D934}|fps.Game.csproj|solutionrelative:assets\\fps\\scripts\\game\\shared\\health.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\movingplatform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\healplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\healplayer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{31CF0B4B-9C5B-6316-BD2A-E254F0EA536C}|fps.Gameplay.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\fps\\scripts\\gameplay\\managers\\playerinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{31CF0B4B-9C5B-6316-BD2A-E254F0EA536C}|fps.Gameplay.csproj|solutionrelative:assets\\fps\\scripts\\gameplay\\managers\\playerinputhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\assets\\poo\\scriptsclase\\turretproyectil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0D07948E-C32A-60E8-BB20-AD9D88C7B04E}|Assembly-CSharp.csproj|solutionrelative:assets\\poo\\scriptsclase\\turretproyectil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\Test\\Scripts\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Assets\\Test\\Scripts\\Player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UISpecialCoins.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\UISpecialCoins.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\UISpecialCoins.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\UISpecialCoins.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\UISpecialCoins.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T16:20:20.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SpecialCoinManager.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\SpecialCoinManager.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\SpecialCoinManager.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\SpecialCoinManager.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\SpecialCoinManager.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T16:19:45.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SpecialCoin.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\SpecialCoin.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\SpecialCoin.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\SpecialCoin.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\SpecialCoin.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwDUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T16:16:58.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Health.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\Game\\Shared\\Health.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Game\\Shared\\Health.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\Game\\Shared\\Health.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Game\\Shared\\Health.cs",
+              "ViewState": "AgIAADoAAAAAAAAAAADwv1oAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T15:50:05.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EnemyController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\AI\\EnemyController.cs",
+              "ViewState": "AgIAAGoBAAAAAAAAAAAswHwBAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-19T15:49:51.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HealPlayer.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\HealPlayer.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\HealPlayer.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\HealPlayer.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\HealPlayer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA+wBUAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:47:19.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DoorMovement.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\DoorMovement.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\DoorMovement.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\DoorMovement.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\DoorMovement.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:24:17.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovingPlatform.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\MovingPlatform.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\MovingPlatform.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\MovingPlatform.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\MovingPlatform.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwD0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T17:14:57.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PlayerInputHandler.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "RelativeDocumentMoniker": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "RelativeToolTip": "Assets\\FPS\\Scripts\\Gameplay\\Managers\\PlayerInputHandler.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAIwBQBAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-18T16:22:14.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "TurretProyectil.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\TurretProyectil.cs",
+              "RelativeDocumentMoniker": "Assets\\POO\\ScriptsClase\\TurretProyectil.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\POO\\ScriptsClase\\TurretProyectil.cs",
+              "RelativeToolTip": "Assets\\POO\\ScriptsClase\\TurretProyectil.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwCUAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T09:55:11.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\Test\\Scripts\\Player.cs",
+              "RelativeDocumentMoniker": "Assets\\Test\\Scripts\\Player.cs",
+              "ToolTip": "C:\\Users\\Usuario\\OneDrive\\Documentos\\Proyectos\\Programacion\\POO\\Assets\\Test\\Scripts\\Player.cs",
+              "RelativeToolTip": "Assets\\Test\\Scripts\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T15:59:07.926Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
